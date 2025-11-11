@@ -1,0 +1,88 @@
+/* -----------------------------
+   KATACHI-STYLE HEADER (Full Blur)
+   ----------------------------- */
+
+.main-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem 0;
+}
+
+.header-blur {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 50px;
+  padding: 0.75rem 2.5rem;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.35);
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  text-decoration: none;
+  display: block;
+  cursor: pointer;
+}
+
+.header-blur:hover {
+  background: rgba(255, 255, 255, 0.12);
+  border-color: rgba(255, 255, 255, 0.18);
+  transform: translateY(-2px);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.45);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+}
+
+.header-blur h1 {
+  color: #ffffff;
+  font-family: "Poppins", sans-serif;
+  letter-spacing: 3px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  margin: 0;
+  transition: letter-spacing 0.3s ease;
+}
+
+.header-blur:hover h1 {
+  letter-spacing: 4px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .main-header {
+    padding: 1rem 0;
+  }
+
+  .header-blur {
+    padding: 0.65rem 1.8rem;
+  }
+
+  .header-blur h1 {
+    font-size: 0.85rem;
+    letter-spacing: 2px;
+  }
+
+  .header-blur:hover h1 {
+    letter-spacing: 3px;
+  }
+}
+
+@media (max-width: 480px) {
+  .header-blur {
+    padding: 0.6rem 1.5rem;
+  }
+
+  .header-blur h1 {
+    font-size: 0.75rem;
+    letter-spacing: 1.5px;
+  }
+
+  .header-blur:hover h1 {
+    letter-spacing: 2px;
+  }
+}
