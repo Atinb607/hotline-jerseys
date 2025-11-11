@@ -1,0 +1,26 @@
+[
+  {
+    "id": "fan-001",
+    "name": "Argentina Home Jersey 2024",
+    "category": "fan",
+    "club": "Argentina",
+    "type": "Home",
+    "price": 4999,
+    "image": "/products/argentina-home.jpg",
+    "sizes": ["S", "M", "L", "XL", "XXL"],
+    "inStock": true,
+    "description": "Official Argentina national team home jersey. Premium quality fabric with breathable technology."
+  },
+  {
+    "id": "fan-002",
+    "name": "Real Madrid Home Jersey 2024",
+    "category": "fan",
+    "club": "Real Madrid",
+    "type": "Home",
+    "price": 5499,
+    "image": "/products/real-madrid-home.jpg",
+    "sizes": ["S", "M", "L", "XL", "XXL"],
+    "inStock": true,
+    "description": "Real Madrid home jersey with iconic white design and club crest."
+  }
+]

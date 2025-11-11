@@ -38,18 +38,35 @@
 }
 
 .header-blur h1 {
-  color: #ffffff;
+  color: #999696;
   font-family: "Poppins", sans-serif;
   letter-spacing: 3px;
   font-size: 0.95rem;
   font-weight: 700;
   text-transform: uppercase;
   margin: 0;
-  transition: letter-spacing 0.3s ease;
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 .header-blur:hover h1 {
   letter-spacing: 4px;
+}
+
+/* Dark Mode (when scrolled into white section) */
+.header-blur.header-dark {
+  background: rgba(0, 0, 0, 0.08);
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+}
+
+.header-blur.header-dark:hover {
+  background: rgba(0, 0, 0, 0.12);
+  border-color: rgba(0, 0, 0, 0.18);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.15);
+}
+
+.header-blur.header-dark h1 {
+  color: #000000;
 }
 
 /* Responsive */

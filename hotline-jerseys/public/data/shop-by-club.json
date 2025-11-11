@@ -1,0 +1,15 @@
+[
+  {
+    "id": "club-001",
+    "name": "Manchester United Home Jersey 2024",
+    "category": "club",
+    "club": "Manchester United",
+    "league": "Premier League",
+    "type": "Home",
+    "price": 5499,
+    "image": "/products/man-utd-home.jpg",
+    "sizes": ["S", "M", "L", "XL", "XXL"],
+    "inStock": true,
+    "description": "Manchester United home jersey with iconic red design."
+  }
+]

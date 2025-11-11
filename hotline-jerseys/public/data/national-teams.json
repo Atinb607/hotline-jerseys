@@ -1,0 +1,14 @@
+[
+  {
+    "id": "national-001",
+    "name": "Brazil Home Jersey 2024",
+    "category": "national",
+    "country": "Brazil",
+    "type": "Home",
+    "price": 5999,
+    "image": "/products/brazil-home.jpg",
+    "sizes": ["S", "M", "L", "XL", "XXL"],
+    "inStock": true,
+    "description": "Official Brazil national team home jersey with iconic yellow color."
+  }
+]

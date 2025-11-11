@@ -1,0 +1,15 @@
+[
+  {
+    "id": "retro-001",
+    "name": "AC Milan 1990 Retro Jersey",
+    "category": "retro",
+    "club": "AC Milan",
+    "year": "1990",
+    "type": "Home",
+    "price": 5999,
+    "image": "/products/milan-1990.jpg",
+    "sizes": ["S", "M", "L", "XL", "XXL"],
+    "inStock": true,
+    "description": "Classic AC Milan jersey from the legendary 1990 season."
+  }
+]

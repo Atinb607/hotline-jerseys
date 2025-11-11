@@ -1,0 +1,16 @@
+[
+  {
+    "id": "player-001",
+    "name": "Messi Argentina Jersey #10",
+    "category": "player",
+    "club": "Argentina",
+    "player": "Lionel Messi",
+    "number": 10,
+    "type": "Home",
+    "price": 6999,
+    "image": "/products/messi-argentina.jpg",
+    "sizes": ["S", "M", "L", "XL", "XXL"],
+    "inStock": true,
+    "description": "Official Lionel Messi Argentina jersey with #10 printing."
+  }
+]
