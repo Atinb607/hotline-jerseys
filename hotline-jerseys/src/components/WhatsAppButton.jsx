@@ -1,19 +1,24 @@
 import React from "react";
 import { FaWhatsapp } from "react-icons/fa";
+import "./WhatsAppButton.css";
 
 export default function WhatsAppButton({ message }) {
-  const phone = "919876543210"; // replace
-  const text = encodeURIComponent(message || "Hi! I'm enquiring about a jersey.");
+  const phone = "919876543210"; // Replace with your actual WhatsApp number
+  const text = encodeURIComponent(message || "Hi! I'm interested in your jerseys.");
+  const whatsappURL = `https://chat.whatsapp.com/FYf6NC6g0sCEXDQAlFSJQT?phone=${phone}&text=${text}`;
+
   return (
     <a
-      className="whatsapp-fab"
-      href={`https://wa.me/${phone}?text=${text}`}
+      href={whatsappURL}
       target="_blank"
-      rel="noreferrer"
+      rel="noopener noreferrer"
+      className="whatsapp-button"
       aria-label="Chat on WhatsApp"
     >
-      <FaWhatsapp size={20} />
-      <span className="fab-text">Chat</span>
+      <div className="whatsapp-icon">
+        <FaWhatsapp />
+      </div>
+      <span className="whatsapp-text">Chat with us</span>
     </a>
   );
 }

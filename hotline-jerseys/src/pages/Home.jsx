@@ -4,6 +4,7 @@ import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import Header from "../components/Header";
 import Navbar from "../components/Navbar";
+import Footer from "../components/Footer";
 import "./Home.css";
 
 gsap.registerPlugin(ScrollTrigger);
@@ -128,7 +129,7 @@ export default function Home() {
         }
       });
 
-      // Hero content fade out on scroll (WITHOUT hero-info)
+      // Hero content fade out on scroll
       gsap.to(".hero-content", {
         opacity: 0,
         y: -50,
@@ -141,7 +142,7 @@ export default function Home() {
         }
       });
 
-      // Keep hero-info visible but move it slightly
+      // Hero info stays visible but moves slightly
       gsap.to(infoRef.current, {
         y: -20,
         ease: "power2.in",
@@ -208,11 +209,11 @@ export default function Home() {
             </div>
             <div>
               <span>🚚</span>
-              <span>Delivered in 6 weeks</span>
+              <span>Delivery within 4-5 weeks</span>
             </div>
             <div>
               <span>✨</span>
-              <span>Lifetime guarantee</span>
+              <span>Free Customization</span>
             </div>
           </div>
         </section>
@@ -295,6 +296,8 @@ export default function Home() {
           </div>
         </section>
       </div>
+
+      <Footer />
     </>
   );
 }
